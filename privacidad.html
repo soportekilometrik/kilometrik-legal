@@ -26,18 +26,18 @@
   <h2>2. Almacenamiento 100 % local</h2>
   <p>Kilometrik no requiere registro ni cuentas de usuario y <strong>no dispone de servidores propios</strong>. Todos los datos que introduces o generas (vehículos, rutas, kilómetros, gastos, peajes, repostajes y preferencias) se almacenan exclusivamente en la memoria local de tu dispositivo.</p>
 
-  <h2>3. Permisos y datos utilizados</h2>
-  <ul>
-    <li><strong>Ubicación (precisa y aproximada) y servicio en primer plano:</strong> Se utilizan únicamente cuando inicias un seguimiento de ruta para calcular la distancia recorrida y registrar el trayecto, mostrando siempre una notificación activa.</li>
-    <li><strong>Cámara:</strong> Se utiliza exclusivamente para escanear tickets de combustible y peajes mediante reconocimiento óptico de caracteres (OCR) procesado directamente en tu dispositivo.</li>
-    <li><strong>Notificaciones:</strong> Necesarias para mostrar el estado del seguimiento GPS activo en primer plano.</li>
-    <li><strong>Acceso a Internet y estado de la red:</strong> Necesario para cargar mapas, consultar precios públicos de carburantes, obtener el nombre del punto de destino de una ruta y descargar módulos del escáner.</li>
-  </ul>
+ <h2>3. Permisos y datos utilizados</h2>
+<ul>
+  <li><strong>Ubicación (precisa y aproximada) y servicio en primer plano:</strong> Se utilizan en primer plano cuando inicias un seguimiento de ruta para calcular la distancia recorrida y registrar el trayecto, o cuando abres el mapa de gasolineras para localizar estaciones cercanas.</li>
+  <li><strong>Cámara:</strong> Se utiliza para escanear tickets de combustible y peajes, así como para capturar o leer el cuentakilómetros, mediante reconocimiento óptico de caracteres (OCR) procesado directamente en tu dispositivo.</li>
+  <li><strong>Notificaciones:</strong> Necesarias para mostrar el estado del seguimiento GPS activo en primer plano.</li>
+  <li><strong>Acceso a Internet y estado de la red:</strong> Necesario para cargar mapas, consultar precios públicos de carburantes, obtener el nombre del punto de destino de una ruta y descargar módulos del escáner o del OCR.</li>
+</ul>
 
   <h2>4. Servicios de terceros</h2>
   <p>Aunque tus registros personales no se envían a ningún servidor propio, la aplicación se conecta puntualmente a los siguientes servicios externos para ofrecer sus funcionalidades:</p>
   <ul>
-    <li><strong>Google ML Kit y Google Play Services:</strong> El escaneo y reconocimiento de texto (OCR) se ejecuta en el dispositivo. Google puede descargar módulos necesarios para el escáner y recopilar telemetría técnica anónima de rendimiento y diagnóstico conforme a la Política de Privacidad de Google.</li>
+   <li><strong>Google ML Kit y Google Play Services:</strong> El escaneo y reconocimiento de texto (OCR) se ejecuta en el dispositivo. Google puede descargar módulos necesarios para el escáner y recopilar telemetría técnica y de diagnóstico, que puede incluir identificadores de instalación del SDK según la documentación de Google.</li>
     <li><strong>MapLibre / OpenFreeMap:</strong> Para descargar las teselas visuales de los mapas mostrados en la aplicación.</li>
     <li><strong>API de precios de carburantes del MITECO:</strong> Consulta de datos públicos de estaciones de servicio en España.</li>
     <li><strong>Android Geocoder:</strong> Utilizado puntualmente para traducir las coordenadas del punto final de una ruta a un nombre de ubicación legible.</li>
